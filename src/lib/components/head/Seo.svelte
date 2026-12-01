@@ -5,7 +5,7 @@
 	 */
 	let {
 		title,
-		description = 'The yearly survey about Omarchy Linux. #StateOfOmarchy',
+		description = 'The yearly survey about SigmaOS Linux. #StateOfSigmaOS',
 		image = '/og-image.png',
 		origin
 	}: {
@@ -22,7 +22,7 @@
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<meta property="og:type" content="website" />
-	<meta property="og:site_name" content="State of Omarchy" />
+	<meta property="og:site_name" content="State of SigmaOS" />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
 	<meta property="og:image" content={imageUrl} />

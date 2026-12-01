@@ -10,7 +10,7 @@
 <div class="flex-col justify-center gap-2">
 	<img
 		src={LogoDark}
-		alt="State of Omarchy 2026"
+		alt="State of SigmaOS 2026"
 		width="652"
 		height="251"
 		fetchpriority="high"
@@ -18,7 +18,7 @@
 	/>
 	<img
 		src={LogoLight}
-		alt="State of Omarchy 2026"
+		alt="State of SigmaOS 2026"
 		width="652"
 		height="251"
 		fetchpriority="high"

@@ -28,7 +28,7 @@
 	);
 </script>
 
-<Seo title="Sign-in link problem — State of Omarchy 2026" origin={page.url.origin} />
+<Seo title="Sign-in link problem — State of SigmaOS 2026" origin={page.url.origin} />
 
 <div class="flex min-h-screen flex-col items-center justify-center gap-8 px-4 py-12">
 	<Logo />

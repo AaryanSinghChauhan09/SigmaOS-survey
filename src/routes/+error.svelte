@@ -19,7 +19,7 @@
 	);
 </script>
 
-<Seo title={`${page.status} — State of Omarchy 2026`} origin={page.url.origin} />
+<Seo title={`${page.status} — State of SigmaOS 2026`} origin={page.url.origin} />
 
 <div class="flex min-h-screen flex-col items-center justify-center gap-8 px-4 py-12">
 	<Card class="w-full max-w-md bg-transparent">

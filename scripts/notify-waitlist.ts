@@ -21,8 +21,8 @@ if (!databaseUrl) throw new Error('DATABASE_URL is not set');
 const client = createClient({ url: databaseUrl, authToken: process.env.DATABASE_AUTH_TOKEN });
 const db = drizzle(client);
 
-const origin = process.env.ORIGIN ?? 'https://stateofomarchy.com';
-const from = process.env.RESEND_FROM ?? 'State of Omarchy <onboarding@resend.dev>';
+const origin = process.env.ORIGIN ?? 'https://stateofsigmaos.com';
+const from = process.env.RESEND_FROM ?? 'State of SigmaOS <onboarding@resend.dev>';
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null;
 
 async function sendLaunchEmail(to: string): Promise<void> {
@@ -34,11 +34,11 @@ async function sendLaunchEmail(to: string): Promise<void> {
 	const { error } = await resend.emails.send({
 		from,
 		to,
-		subject: 'The State of Omarchy 2026 survey is live',
-		text: `The State of Omarchy 2026 survey is open.\n\nTake it here:\n${url}`,
+		subject: 'The State of SigmaOS 2026 survey is live',
+		text: `The State of SigmaOS 2026 survey is open.\n\nTake it here:\n${url}`,
 		html: `<div style="font-family:sans-serif;max-width:480px;margin:0 auto;padding:24px">
 			<h2 style="margin:0 0 12px">The survey is live</h2>
-			<p style="color:#555">Thanks for waiting — the State of Omarchy 2026 survey is open now.</p>
+			<p style="color:#555">Thanks for waiting — the State of SigmaOS 2026 survey is open now.</p>
 			<a href="${url}" style="display:inline-block;background:#000;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;margin:16px 0">Take the survey</a>
 		</div>`
 	});

@@ -141,7 +141,7 @@
 		{#if showForm}
 			<div in:fly={stageEnter} out:fade={stageExit}>
 				<CardHeader class="text-center">
-					<CardTitle>Shape where Omarchy goes next</CardTitle>
+					<CardTitle>Shape where SigmaOS goes next</CardTitle>
 				</CardHeader>
 			</div>
 		{/if}

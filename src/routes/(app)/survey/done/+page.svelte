@@ -31,22 +31,22 @@
 		{
 			href: 'https://donate.sigmaos.org',
 			icon: RiHeartLine,
-			title: 'Become a Patron of Omarchy'
+			title: 'Become a Patron of SigmaOS'
 		},
 		{
 			href: 'https://sigmaos.org/merch',
 			icon: RiTShirtLine,
-			title: 'Get Omarchy Merch'
+			title: 'Get SigmaOS Merch'
 		}
 	];
 
 	const shareText = $derived(
-		`I just completed the ${data.editionTitle} ${data.editionYear} survey! ${page.url.origin} #StateOfOmarchy`
+		`I just completed the ${data.editionTitle} ${data.editionYear} survey! ${page.url.origin} #StateOfSigmaOS`
 	);
 	const xUrl = $derived(`https://x.com/intent/post?text=${encodeURIComponent(shareText)}`);
 </script>
 
-<Seo title="Thanks — State of Omarchy 2026" origin={page.url.origin} />
+<Seo title="Thanks — State of SigmaOS 2026" origin={page.url.origin} />
 
 <div
 	class="mx-auto flex min-h-screen w-full max-w-2xl flex-col items-center justify-center gap-6 px-4 py-12"

@@ -1,4 +1,4 @@
-# State of Omarchy 2026 — survey definition
+# State of SigmaOS 2026 — survey definition
 # Source of truth for the form UI and the responses schema.
 #
 # Types:
@@ -36,20 +36,20 @@ survey:
   id: state_of_sigmaos
   editionId: sigmaos2026
   year: 2026
-  title: State of Omarchy
-  hashtag: StateOfOmarchy
+  title: State of SigmaOS
+  hashtag: StateOfSigmaOS
   estimatedMinutes: 8
   version: 3
 
 sections:
   - id: setup
     title: Setup
-    description: How you installed Omarchy and how you run it.
+    description: How you installed SigmaOS and how you run it.
     questions:
       - id: first_linux
         type: single
         required: true
-        prompt: Is Omarchy your first experience with a Linux distribution?
+        prompt: Is SigmaOS your first experience with a Linux distribution?
         options:
           - id: yes
             label: Yes
@@ -59,7 +59,7 @@ sections:
       - id: daily_driver
         type: single
         required: true
-        prompt: Is Omarchy your daily driver?
+        prompt: Is SigmaOS your daily driver?
         options:
           - id: only
             label: Yes — it's my only daily machine
@@ -84,9 +84,9 @@ sections:
           - id: vm
             label: Virtual machine
           - id: try_sigmaos_macos
-            label: Try Omarchy app on macOS
+            label: Try SigmaOS app on macOS
           - id: try_sigmaos_windows
-            label: Try Omarchy app on Windows
+            label: Try SigmaOS app on Windows
           - id: apple_silicon
             label: Apple Silicon / Asahi-style install
           - id: other
@@ -95,7 +95,7 @@ sections:
 
       - id: machine_count
         type: single
-        prompt: How many machines run Omarchy?
+        prompt: How many machines run SigmaOS?
         options:
           - id: one
             label: '1'
@@ -123,7 +123,7 @@ sections:
 
       - id: previous_os
         type: multiple
-        prompt: What OS / distros were you primarily using before Omarchy?
+        prompt: What OS / distros were you primarily using before SigmaOS?
         options:
           - id: macos
             label: macOS
@@ -150,7 +150,7 @@ sections:
           - id: other_linux
             label: Other Linux
           - id: none
-            label: None — Omarchy is my first OS on this machine
+            label: None — SigmaOS is my first OS on this machine
         allowOther: true
 
   - id: hardware
@@ -160,7 +160,7 @@ sections:
       - id: machine_types
         type: multiple
         required: true
-        prompt: What hardware are you running Omarchy on?
+        prompt: What hardware are you running SigmaOS on?
         options:
           - id: framework
             label: Framework
@@ -230,7 +230,7 @@ sections:
       - id: quattro_status
         type: single
         required: true
-        prompt: Are you using Omarchy Quattro (v4.x)?
+        prompt: Are you using SigmaOS Quattro (v4.x)?
         options:
           - id: fresh
             label: Fresh v4.x install
@@ -413,7 +413,7 @@ sections:
     questions:
       - id: terminal
         type: single
-        prompt: Which terminal do you use on Omarchy?
+        prompt: Which terminal do you use on SigmaOS?
         options:
           - id: foot
             label: Foot (default)
@@ -431,7 +431,7 @@ sections:
 
       - id: editor
         type: multiple
-        prompt: Editors you actually use on Omarchy?
+        prompt: Editors you actually use on SigmaOS?
         options:
           - id: neovim
             label: Neovim
@@ -655,7 +655,7 @@ sections:
 
       - id: ai_share
         type: single
-        prompt: Roughly how much of your coding on Omarchy is agent-assisted?
+        prompt: Roughly how much of your coding on SigmaOS is agent-assisted?
         options:
           - id: p0
             label: 0%
@@ -676,10 +676,10 @@ sections:
     questions:
       - id: update_cadence
         type: single
-        prompt: How often do you update Omarchy?
+        prompt: How often do you update SigmaOS?
         options:
           - id: prompted
-            label: When Omarchy prompts
+            label: When SigmaOS prompts
           - id: weekly
             label: Weekly on purpose
           - id: monthly
@@ -733,7 +733,7 @@ sections:
 
       - id: security
         type: single
-        prompt: How do you feel about Omarchy's security posture?
+        prompt: How do you feel about SigmaOS's security posture?
         options:
           - id: comfortable
             label: Comfortable
@@ -751,7 +751,7 @@ sections:
       - id: games_on_sigmaos
         type: single
         required: true
-        prompt: Do you game on Omarchy?
+        prompt: Do you game on SigmaOS?
         options:
           - id: steam
             label: Yes — Steam / Proton
@@ -781,7 +781,7 @@ sections:
     questions:
       - id: recommend
         type: nps
-        prompt: How likely are you to recommend Omarchy to a friend who already uses a computer for work?
+        prompt: How likely are you to recommend SigmaOS to a friend who already uses a computer for work?
         min: 0
         max: 10
 
@@ -800,7 +800,7 @@ sections:
 
       - id: biggest_wins
         type: multiple
-        prompt: In your opinion, what are the biggest selling points of Omarchy?
+        prompt: In your opinion, what are the biggest selling points of SigmaOS?
         limit: 3
         options:
           - id: install
@@ -829,7 +829,7 @@ sections:
 
       - id: biggest_pains
         type: multiple
-        prompt: In your opinion, what are the biggest pain points with Omarchy?
+        prompt: In your opinion, what are the biggest pain points with SigmaOS?
         limit: 3
         options:
           - id: breakage
@@ -863,7 +863,7 @@ sections:
           - id: both
             label: I use both
           - id: used
-            label: Used it, then moved to Omarchy
+            label: Used it, then moved to SigmaOS
           - id: aware
             label: Know it, don't use it
           - id: unaware
@@ -874,7 +874,7 @@ sections:
         prompt: A year from now you expect to…
         options:
           - id: daily
-            label: Still daily-drive Omarchy
+            label: Still daily-drive SigmaOS
           - id: side
             label: Keep it on a side machine
           - id: leave
@@ -884,7 +884,7 @@ sections:
 
       - id: testimonial
         type: text
-        prompt: Write a testimonial for the Omarchy site (optional)
+        prompt: Write a testimonial for the SigmaOS site (optional)
         maxLength: 280
         placeholder: One or two sentences
 
@@ -893,7 +893,7 @@ sections:
     questions:
       - id: found_via
         type: single
-        prompt: How did you first hear about Omarchy?
+        prompt: How did you first hear about SigmaOS?
         options:
           - id: dhh
             label: DHH
@@ -913,7 +913,7 @@ sections:
 
       - id: found_via_youtube
         type: single
-        prompt: Which YouTube channel did you hear about Omarchy from?
+        prompt: Which YouTube channel did you hear about SigmaOS from?
         showIf:
           questionId: found_via
           op: eq
@@ -946,7 +946,7 @@ sections:
 
       - id: contributed
         type: multiple
-        prompt: Have you ever contributed to Omarchy?
+        prompt: Have you ever contributed to SigmaOS?
         options:
           - id: issue
             label: Reported an issue
@@ -992,7 +992,7 @@ sections:
         prompt: Years using a tiling window manager?
         options:
           - id: first
-            label: Omarchy is my first
+            label: SigmaOS is my first
           - id: lt1
             label: Under 1
           - id: y1_3

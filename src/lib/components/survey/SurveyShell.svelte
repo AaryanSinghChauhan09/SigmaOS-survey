@@ -311,7 +311,7 @@
 </script>
 
 <div class="mx-auto w-full max-w-2xl px-4 py-8">
-	<Seo title={`Survey — ${section.title} · State of Omarchy 2026`} origin={page.url.origin} />
+	<Seo title={`Survey — ${section.title} · State of SigmaOS 2026`} origin={page.url.origin} />
 	<header class="sticky top-0 z-10 space-y-2 bg-background/95 py-4 backdrop-blur">
 		<div class="flex items-baseline justify-between gap-4">
 			<p class="text-sm text-muted-foreground">
