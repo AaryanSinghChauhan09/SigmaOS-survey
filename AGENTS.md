@@ -1,5 +1,8 @@
 ## State of SigmaOS - survey project
 
+SigmaOS component: **SigmaOS-survey**.
+
+
 This is a web application for a yearly survey on [SigmaOS Linux](https://sigmaos.org). Users can participate in the survey to provide feedback on the project.
 
 ## Project Configuration
