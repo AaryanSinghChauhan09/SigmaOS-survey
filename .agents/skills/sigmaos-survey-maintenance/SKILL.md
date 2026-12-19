@@ -1,6 +1,6 @@
 ---
 name: sigmaos-survey-maintenance
-description: Maintain SigmaOS-survey (sigmaos): Maintain SigmaOS-survey implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-survey (sigmaos): Maintain SigmaOS-survey implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-survey Maintenance & Parity Skill
