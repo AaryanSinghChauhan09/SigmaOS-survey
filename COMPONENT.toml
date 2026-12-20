@@ -1,5 +1,6 @@
 [component]
 name = "sigmaos-survey"
+description = "> Forked from SigmaOS/sigmaos-survey (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-survey"
 kind = "component"
 license = "GPL-3.0-or-later"
