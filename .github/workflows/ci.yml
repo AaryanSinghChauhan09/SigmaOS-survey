@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DATABASE_URL: 'file:local.db'
-      DATABASE_AUTH_TOKEN: 'ci-local-db-no-token-needed'
+      DATABASE_AUTH_TOKEN: ${{ secrets.DATABASE_AUTH_TOKEN || 'ci-local-db-no-token-needed' }}
       ORIGIN: 'http://localhost:5173'
-      BETTER_AUTH_SECRET: 'ci-only-secret-not-for-production'
-      RESEND_API_KEY: 're_ci_dummy_key'
+      BETTER_AUTH_SECRET: ${{ secrets.BETTER_AUTH_SECRET || 'ci-only-secret-not-for-production' }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY || 're_ci_dummy_key' }}
       RESEND_FROM: 'State of SigmaOS <survey@sigmaos.org>'
       SURVEY_LAUNCHED: 'false'
     steps:
