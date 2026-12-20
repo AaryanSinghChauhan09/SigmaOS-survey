@@ -1,6 +1,6 @@
 # SigmaOS-survey
 
-SigmaOS -survey component.
+> Forked from SigmaOS/sigmaos-survey (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
