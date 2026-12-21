@@ -1,7 +1,5 @@
 # SigmaOS-survey
 
-> Forked from SigmaOS/sigmaos-survey (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-survey` is a SigmaOS component repository. It follows the fleet-wide
