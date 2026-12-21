@@ -8,8 +8,8 @@
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sigmaos-survey` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Not recorded in COMPONENT.toml
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Test Evidence:** No dedicated test suite detected
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `TypeScript/JavaScript` (`package.json`)
 - **Codebase Footprint:** 56 source file(s), 2805 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `ci.yml`
