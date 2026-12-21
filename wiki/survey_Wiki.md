@@ -1,6 +1,6 @@
 # SigmaOS-survey Component Wiki
 
-SigmaOS SigmaOS-survey component
+Yearly SigmaOS community survey app (SvelteKit)
 
 ## Overview
 
