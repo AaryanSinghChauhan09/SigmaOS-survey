@@ -6,7 +6,7 @@ Yearly SigmaOS community survey app (SvelteKit)
 
 SigmaOS-survey is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-survey`
 
 **Depends on:** (none)
 
