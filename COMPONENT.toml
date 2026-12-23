@@ -15,4 +15,4 @@ provides = ["sigmaos-survey"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
