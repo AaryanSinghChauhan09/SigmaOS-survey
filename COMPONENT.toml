@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-survey"
+name = "SigmaOS-survey"
 description = "Yearly SigmaOS community survey app (SvelteKit)"
 id = "sigmaos-survey"
 kind = "component"
